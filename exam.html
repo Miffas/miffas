@@ -2,7 +2,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>2026数学测试题5</title>
+    <title>2026年数学综合性测试</title>
     <style>
         body {
             line-height: 2;
@@ -68,6 +68,15 @@
             text-align: center;
         }
 
+        div.flex {
+            display: flex;
+        }
+
+        .flex > * {
+            flex: 1;
+            flex-basis: auto;
+        }
+
         input {
             padding: 0%;
             font-size: 1rem;
@@ -83,99 +92,75 @@
         svg {
             border: none;
             font-size: 1rem;
-            margin: 0;
+            padding: 5px;
+        }
+
+        img[alt="svg"] {
+            border: none;
+            font-size: 1rem;
+            padding: 5px;
         }
     </style>
-    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-svg.js"></script>
+    <script src="./tex-mml-chtml.js"></script>
 </head>
 <body>
-<div class="large center bold">2026年数学测试题5</div><br>
-<span class="bold">一. 单项选择题: 每空填写一个大写字母, 共5题, 满分40分.</span><br><br>
+<div class="large center bold">2026年数学综合性测试</div><br>
 
-1. 球的表面积增加1倍, 球的体积增加到原来的 <input type="text" placeholder="单选, 8分" id="1"> 倍<br>
-A. 1;<br>
-B. \(\sqrt{2}\);<br>
+<span class="bold">一. 不定项选择题: 每空填写1~4个大写字母(不加空格和符号, 按顺序填写). 每题按照[题目总分*选择的选项数/正确答案的选项数]向上取整给分, 任意一个选项选错得0分. 共2题, 每题10分, 满分20分.</span><br><br>
+
+1. 已知命题A: "命题B,C中至少有一个为真", 命题B: "命题A,D中至少有一个为假", 命题C: "命题A,B,D中至少有一个为真", 命题D: "命题A,B,C中至少有一个为假". 则命题A,B,C,D中可能有 <input type="text" placeholder="不定项, 10分" id="1"> 个为真.<br>
+A. 0;<br>
+B. 1;<br>
 C. 2;<br>
-D. \(2\sqrt{2}\).<br><br>
+D. 3.<br><br>
+<!-- 答案: D -->
 
-2. 圆锥的侧面展开图形状是 <input type="text" placeholder="单选, 8分" id="2"><br>
-A. 扇形;<br>
-B. 半圆;<br>
-C. 圆;<br>
-D. 三角形.<br><br>
+2. 已知有无穷多个①棱长为1的正四面体 ②棱长为1的正方体 ③棱长为1的正八面体 ④棱长均为1的正三棱柱, 将无穷多个 <input type="text" placeholder="不定项, 10分" id="2"> 组合, 可以填满整个空间.<br>
+A. ①③;<br>
+B. ①④;<br>
+C. ②③;<br>
+D. ②④.<br><br>
+<!-- 答案：AD -->
 
-3. 一个棱长为a的正四面体可以装入一个棱长为1的正方体容器 (忽略容器厚度), 则a的最大值为 <input type="text" placeholder="单选, 8分" id="3"><br>
-A. 1;<br>
-B. \(\sqrt{6}-\sqrt{2}\) ;<br>
-C. \(\frac{\sqrt{6}}{2}\) ;<br>
-D. \(\sqrt{2}\) .<br><br>
+<span class="bold">二. 填空题: 共8题, 每题10分, 满分80分.</span><br><br>
 
-4. 如图, 在正方形ABCD中, AB=2, E,F,G,H分别为AB, BC, CD, DA的中点. 在正方形ABCD内随机取一点P, P到AB,BC,EG,FH的距离之和小于3的概率是 <input type="text" placeholder="单选, 8分" id="4"><br>
-A. \(\frac{1}{2}\) ;<svg width="130" height="130" xmlns="http://www.w3.org/2000/svg" style="float: right;">
-    <path d="M 20 20 h 90 v 90 h -90 Z" fill="transparent" stroke="black"/>
-    <path d="M 20 65 h 90" fill="transparent" stroke="black"/>
-    <path d="M 65 20 v 90" fill="transparent" stroke="black"/>
-    <path d="M 20 50 h 60 v 60" fill="transparent" stroke="black" stroke-dasharray="4 2"/>
-    <text x="5" y="20">A</text>
-    <text x="5" y="70">E</text>
-    <text x="5" y="120">B</text>
-    <text x="60" y="127">F</text>
-    <text x="115" y="120">C</text>
-    <text x="115" y="70">G</text>
-    <text x="115" y="20">D</text>
-    <text x="60" y="15">H</text>
-    <text x="82" y="50">P</text>
-</svg><br>
-B. \(\frac{17}{32}\) ;<br>
-C. \(\frac{9}{16}\) ;<br>
-D. \(\frac{3}{4}\) .<br><br>
+3. 已知有4个完全相同的正方体, 将它们拼在一起, 每两个相邻的正方体有一整面相接, 可以拼成的不同形状共有 <input type="text" placeholder="填空, 10分" id="3"> 种 (将旋转后可以完全重合的看作同一种形状).<br><br>
+<!-- 答案：8 -->
 
-5. 在物理公式 \(R=\rho\frac{L}{S}\) 中, R的单位是&Omega;, L的单位是m, S的单位是m², 则&rho;的单位是 <input type="text" placeholder="单选, 8分" id="5"><br>
-A. &Omega;·m;<br>
-B. &Omega;/m;<br>
-C. m/&Omega;;<br>
-D. &Omega;<sup>-1</sup>·m<sup>-1</sup>.<br><br>
+4. 把n个大小相等的绿球都贴在一个红球上 (n为正整数). 把两个相接的绿球球心的连线段称为球连线. 已知每两条有交点的球连线形成的角相等, 每个绿球连接的绿球数相等且大于2.<br>
+(1) n的最小值为 <input type="text" placeholder="填空, 5分" id="4"><br>
+(2) n的所有可能值之和为 <input type="text" placeholder="填空, 5分" id="5"><br><br>
+<!-- 答案: 4,32 -->
 
-<span class="bold">二. 不定项选择题: 每空填写1~4个大写字母(不加空格和符号, 按顺序填写). 每题按照[题目总分*选择的选项数/正确答案的选项数]向上取整给分, 任意一个选项选错得0分. 共2题, 满分20分.</span><br><br>
+5. 在一个正方形内, 用m条不共线的线段把正方形分成n个区域.<br>
+(1) 如果m=5, 那么n的最大值为 <input type="text" placeholder="填空, 5分" id="6"><br>
+(2) 如果n=2026, 那么m的最小值为 <input type="text" placeholder="填空, 5分" id="7"><br><br>
+<!-- 答案: 16,64 -->
 
-6. 一个简单多面体的每面都是三角形, 顶点数,棱数,面数分别是V,E,F, 根据欧拉定理, V,E,F满足V-E+F=2. 则 <input type="text" placeholder="不定项, 10分" id="6"><br>
-A. F可以是大于等于4的任意整数;<br>
-B. 如果该多面体的每条棱长相等, 那么它一定是正多面体;<br>
-C. 该多面体中, 平均每个顶点聚集的棱数一定等于 \(\frac{2E}{V}\) ;<br>
-D. 该多面体中, 一定有2E=3F.<br><br>
+<div class="flex"><div>6. 如图, 玻璃球从钉板的上方 (黄色位置) 滚下, 落到每个钉子 (图中为黑点) 上方时, 向左和向右滚下的概率相等 (如果一侧有障碍, 往另一侧滚). 图中的虚线是小球滚下的可能路径. 让足够多个玻璃球先后从上方滚下, 平均每512个玻璃球中有 <input type="text" placeholder="填空, 10分" id="8"> 个落到最下方的绿色位置.<br><br>
+<!-- 答案: 93 -->
+</div><img src="gedb2.svg" alt="svg" width="104" height="196"></div>
 
-7. 已知一个正八面体的一个顶点为A. 一个小球从A出发, 每一次都会随机地移动到离它最近的四个顶点中的一个 (移动到这四个顶点的概率相等, 不含它所在的顶点). 记小球在第i次移动后位于A的概率为 \(P(A_i)\) \((i>0)\), 则 <input type="text" placeholder="不定项, 10分" id="7"><br>
-A. \(P(A_1)=0\) ;<br>
-B. 当且仅当n为正偶数时, \(P(A_n)>P(A_{n-1})\) ;<br>
-C. n越大, \(P(A_n)-\dfrac{1}{6}\) 的绝对值越小;<br>
-D. 对于任意正整数n, \(P(A_n)=\dfrac{1}{6}-\dfrac{1}{6\times (-2)^n}\) .<br><br>
+7. 对于任意正整数m和n, 定义: 若m和n的最大公因数为1, 即能同时整除m和n的最大整数是1, 则称m和n互素. 在与1995互素的正整数中:<br>
+(1) 小于20的有 <input type="text" placeholder="填空, 5分" id="9"> 个;<br>
+<!-- 答案: 8 -->
+(2) 小于1995的有 <input type="text" placeholder="填空, 5分" id="10"> 个.<br><br>
+<!-- 答案: 862 -->
 
-<span class="bold">三. 填空题: 共4题, 满分40分.</span><br><br>
+8. (1) 将三维立方体的每两个顶点间用直线段相连, 得到 <input type="text" placeholder="填空, 5分" id="11"> 个直角三角形;<br>
 
-8. 已知a和b是实数, 则数据5a<sup>2</sup>,20a,5b<sup>2</sup>,40b,30的平均值最小为 <input type="text" placeholder="填空, 10分" id="8"><br><br>
+(2) 就像将二维正方形升到三维变成三维立方体一样, 将三维立方体升到六维后变成六维超立方体, 把它的每两个顶点间用直线段相连, 得到 <input type="text" placeholder="填空, 5分" id="12"> 个直角三角形.<br><br>
+<!-- 答案：48, 19264 -->
 
-<svg width="202" height="155" xmlns="http://www.w3.org/2000/svg" style="float: right;">
-    <path d="M 10 55 L 62 55 L 36 10 L 10 55 L 36 100 L 62 55 L 88 100 L 114 55 L 140 100 L 166 55 L 192 100 L 166 145 L 140 100 L 192 100 M 192 100 L 140 100 L 88 100 L 36 100 M 62 55 L 166 55" fill="transparent" stroke="black"/>
-    <text x="31" y="45">A</text>
-    <text x="31" y="75">B</text>
-    <text x="57" y="90">C</text>
-    <text x="83" y="75">D</text>
-    <text x="109" y="90">E</text>
-    <text x="135" y="75">F</text>
-    <text x="161" y="90">G</text>
-    <text x="161" y="120">H</text>
-</svg>
+9. 对于一个正方体, 从正前方看, 定义操作A: 向左转90°, 即上面和下面不变, 将前面转到左面; B: 向上转90°, 即左面和右面不变, 将前面转到上面; C: 顺时针转90°, 即前面和后面不变, 将左面转到上面 (中心对称点不变). 转动一个正方体 \(k\) 轮. 其中, 对于第n轮转动, 先后执行3步操作: ①若n能被2整除, 执行A; ②若n能被3整除, 执行B; ③若n能被5整除, 执行C.<br>
+(1) 如果 \(k=6\), 那么正方体原来的前面转到了 <input type="text" placeholder="填空, 5分" id="13"> 面 (填 "上", "下", "左", "右", "前" 或 "后");<br>
+(2) 如果 \(k=2^{2026}\), 那么正方体原来的左面转到了 <input type="text" placeholder="填空, 5分" id="14"> 面 (填 "上", "下", "左", "右", "前" 或 "后").<br><br>
+<!-- 答案：右, 右 -->
 
-9. 右图是一个正八面体的展开图, 与A相对的面是 <input type="text" placeholder="填空, 10分" id="9"><br><br><br>
-
-10. 将某一时刻的分和秒分别记作M<sub>0</sub>和S<sub>0</sub>, 将比它晚t秒的时刻的分和秒分别记作M<sub>t</sub>和S<sub>t</sub> (M<sub>0</sub>, S<sub>0</sub>均为整数, t为正整数). 已知k为正整数, M<sub>11k</sub>=M<sub>0</sub>, S<sub>9k</sub>=S<sub>0</sub>, 则k的最小值为 <input type="text" placeholder="填空, 10分" id="10"><br><br>
-
-11. 集合之间的关系与运算可以这样表示:<br>
-A&Union;B: A和B的并集, 即A和B中所有的元素组成的集合;<br>
-A&Intersection;B: A和B的交集, 即A和B共有的元素组成的集合;<br>
-A&sube;B: A包含于B, 即A的所有元素都属于B. <br>
-本题用card(A)表示集合A中元素的个数. <br>
-已知集合A,B,C,D,E, card(A)=6, card(B)=8, card(A&Intersection;B)=4, C&sube;A, D&sube;B, card(C&Intersection;D)=0, E=C&Union;D, 则有 <input type="text" placeholder="填空, 10分" id="11"> 个不同的集合E, 满足card(C)=card(D)=3. <br><br>
+10. 某个公交站有15路和25路经过, 都能在相近的时间内到达地点A. 15路的等车时间均匀分布在0~16分钟之间, 25路的等车时间均匀分布在0~24分钟之间. 小明在随机时间到达公交站, 目的地是A, 在15路和25路中乘最先到站的一班 (不计公交的停车时间).<br>
+(1) 15路先到站的概率约为 <input type="text" placeholder="填空, 5分" id="15"> % (填整数, 四舍五入).<br>
+(2) 假设小明每天都这样等车, 在足够多次等车中, 平均等车时间约为 <input type="text" placeholder="填空, 5分" id="16"> 分钟 (填带小数点的小数, 精确到小数点后1位, 四舍五入).<br><br>
+<!-- 答案：67, 6.2 -->
 
 <div class="pad"><button type="button" onclick="calc()">查看成绩</button><br></div>
 <div class="pad">
@@ -185,51 +170,43 @@ A&sube;B: A包含于B, 即A的所有元素都属于B. <br>
 </div>
 <script>
     const table = document.getElementById("0");
+    const questions = ["1","2","3","4(1)","4(2)","5(1)","5(2)","6","7(1)","7(2)","8(1)","8(2)","9(1)","9(2)","10(1)","10(2)"]; // 题号列表, 对应id
     const answers = [
-        {"D": 8},
-        {"A": 8},
-        {"D": 8},
-        {"B": 8},
-        {"A": 8},
-
         {
-            "C": 5,
+            "D": 10,
+        },
+        {
+            "A": 5,
             "D": 5,
-            "CD": 10,
+            "AD": 10,
         },
 
-        {
-            "A": 4,
-            "B": 4,
-            "C": 4,
-            "AB": 7,
-            "AC": 7,
-            "BC": 7,
-            "ABC": 10,
-        },
-
-        {"-14": 10},
-        {"H": 10},
-        {"980": 10},
-        {"195": 10},
+        {"8": 10},
+        {"4": 5}, {"32": 5},
+        {"16": 5}, {"64": 5},
+        {"93": 10},
+        {"8": 5}, {"862": 5},
+        {"48": 5}, {"19264": 5},
+        {"右": 5}, {"右": 5},
+        {"67": 5}, {"6.2": 5}
     ];
     function calc() {
         let a = 0;
         table.innerHTML = "<th>题号</th><th>得分</th>";
         for (let i = 0; i < answers.length; i++) {
-            const score = answers[i][document.getElementById(`${i+1}`).value.toUpperCase().replace(/[^A-Z,0-9,.,-]/g,"")]||0;
+            const score = answers[i][document.getElementById(`${i+1}`).value.toUpperCase().replace(/[^A-Z,0-9,.,-,\u4e00-\u9fa5]/g,"")]||0;
             a += score;
             const tr = document.createElement("tr");
             const td1 = document.createElement("td");
             const td2 = document.createElement("td");
-            td1.textContent = i+1;
+            td1.textContent = questions[i];
             td2.textContent = score;
             tr.appendChild(td1);
             tr.appendChild(td2);
             table.appendChild(tr);
         }
-        const aList = [80,60,50,40,30,20,15,0];
-        const gradeList = ["A+","A","B+","B","C+","C","D+","D"];
+        const aList = [70,55,45,35,25,20,15,10,0];
+        const gradeList = ["A+","A","A-","B+","B","C+","C","D+","D"];
         let grade;
         for (let i = 0; i < aList.length; i++) {
             if (a >= aList[i]) {
