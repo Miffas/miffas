@@ -1,0 +1,222 @@
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026年数学综合性测试</title>
+    <style>
+        body {
+            line-height: 2;
+            font-family: System-ui, monospace;
+            box-sizing: border-box;
+        }
+        .large {
+            font-size: 1.2rem;
+        }
+        .red {
+            color: red;
+        }
+        .bold {
+            font-weight: bold;
+        }
+        .center {
+            text-align: center;
+        }
+        table {
+            margin: 0;
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            /*box-shadow: 0 2px 5px rgba(0,0,0,0.1);*/
+            border: 1px solid black;
+        }
+
+        button {
+            margin: 0;
+            width: 100%;
+            font-size: 1rem;
+            padding: 5px 10px;
+            border: 1px solid black;
+            background-color: #eee;
+            font-weight: bold;
+        }
+
+        .withbottom {
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            /*padding: 2px 3px;*/
+            text-align: center;
+            border: 1px solid black;
+            padding: 5px 10px;
+        }
+
+        th {
+            background-color: #eee;
+            font-weight: bold;
+        }
+
+        div {
+            margin: 0%;
+        }
+
+        div.pad {
+            padding: 5px;
+        }
+
+        div.mid {
+            text-align: center;
+        }
+
+        div.flex {
+            display: flex;
+        }
+
+        .flex > * {
+            flex: 1;
+            flex-basis: auto;
+        }
+
+        input {
+            padding: 0%;
+            font-size: 1rem;
+            width: 6rem;
+        }
+
+        #x {
+            margin: 5px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        svg {
+            border: none;
+            font-size: 1rem;
+            padding: 5px;
+        }
+
+        img[alt="svg"] {
+            border: none;
+            font-size: 1rem;
+            padding: 5px;
+        }
+    </style>
+    <script src="./tex-mml-chtml.js"></script>
+</head>
+<body>
+<div class="large center bold">2026年数学综合性测试答题区</div><br>
+
+<span class="bold">一. 不定项选择题: 每空填写1~4个大写字母(不加空格和符号, 按顺序填写). 每题按照[题目总分*选择的选项数/正确答案的选项数]向上取整给分, 任意一个选项选错得0分. 共2题, 每题10分, 满分20分.</span><br><br>
+
+<div class="flex">
+<div>1. <input type="text" placeholder="10分" id="1"></div>
+<div>2. <input type="text" placeholder="10分" id="2"></div>
+</div><br>
+
+<span class="bold">二. 填空题: 共8题, 每题10分, 满分80分.</span><br><br>
+
+<div class="flex">
+<div>3. <input type="text" placeholder="10分" id="3"></div>
+</div>
+<div class="flex">
+<div>4(1) <input type="text" placeholder="5分" id="4"></div>
+<div>4(2) <input type="text" placeholder="5分" id="5"></div>
+</div>
+<div class="flex">
+<div>5(1) <input type="text" placeholder="5分" id="6"></div>
+<div>5(2) <input type="text" placeholder="5分" id="7"></div>
+</div>
+<div class="flex">
+<div>6. <input type="text" placeholder="10分" id="8"></div>
+</div>
+<div class="flex">
+<div>7(1) <input type="text" placeholder="5分" id="9"></div>
+<div>7(2) <input type="text" placeholder="5分" id="10"></div>
+</div>
+<div class="flex">
+<div>8(1) <input type="text" placeholder="5分" id="11"></div>
+<div>8(2) <input type="text" placeholder="5分" id="12"></div>
+</div>
+<div class="flex">
+<div>9(1) <input type="text" placeholder="5分" id="13"></div>
+<div>9(2) <input type="text" placeholder="5分" id="14"></div>
+</div>
+<div class="flex">
+<div>10(1) <input type="text" placeholder="5分" id="5"></div>
+<div>10(2) <input type="text" placeholder="5分" id="6"></div>
+</div><br>
+
+<div class="pad"><button type="button" onclick="calc()">查看成绩</button><br></div>
+<div class="pad">
+    <table id="0">
+        <th>题号</th><th>得分</th>
+    </table>
+</div>
+<script>
+    const table = document.getElementById("0");
+    const questions = ["1","2","3","4(1)","4(2)","5(1)","5(2)","6","7(1)","7(2)","8(1)","8(2)","9(1)","9(2)","10(1)","10(2)"]; // 题号列表, 对应id
+    const answers = [
+        {
+            "D": 10,
+        },
+        {
+            "A": 5,
+            "D": 5,
+            "AD": 10,
+        },
+
+        {"8": 10},
+        {"4": 5}, {"32": 5},
+        {"16": 5}, {"64": 5},
+        {"93": 10},
+        {"8": 5}, {"862": 5},
+        {"48": 5}, {"19264": 5},
+        {"右": 5}, {"右": 5},
+        {"67": 5}, {"6.2": 5}
+    ];
+    function calc() {
+        let a = 0;
+        table.innerHTML = "<th>题号</th><th>得分</th>";
+        for (let i = 0; i < answers.length; i++) {
+            const score = answers[i][document.getElementById(`${i+1}`).value.toUpperCase().replace(/[^A-Z,0-9,.,-,\u4e00-\u9fa5]/g,"")]||0;
+            a += score;
+            const tr = document.createElement("tr");
+            const td1 = document.createElement("td");
+            const td2 = document.createElement("td");
+            td1.textContent = questions[i];
+            td2.textContent = score;
+            tr.appendChild(td1);
+            tr.appendChild(td2);
+            table.appendChild(tr);
+        }
+        const aList = [70,55,45,35,25,20,15,10,0];
+        const gradeList = ["A+","A","A-","B+","B","C+","C","D+","D"];
+        let grade;
+        for (let i = 0; i < aList.length; i++) {
+            if (a >= aList[i]) {
+                grade = gradeList[i];
+                break;
+            }
+        }
+        const tr = document.createElement("tr");
+        const td1 = document.createElement("td");
+        const td2 = document.createElement("td");
+        td1.textContent = `总分`;
+        td2.textContent = a;
+        tr.appendChild(td1);
+        tr.appendChild(td2);
+        table.appendChild(tr);
+        const trG = document.createElement("tr");
+        const td1G = document.createElement("td");
+        const td2G = document.createElement("td");
+        td1G.textContent = `等级`;
+        td2G.textContent = grade;
+        trG.appendChild(td1G);
+        trG.appendChild(td2G);
+        table.appendChild(trG);
+        //document.getElementById("x").textContent = `成绩: ${a}`;
+        alert(`成绩: ${a}\n等级: ${grade}`);
+    }
+</script>
+</body>
+</html>
