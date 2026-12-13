@@ -27,6 +27,9 @@
         td.r {
             text-align: right;
         }
+        td.lightgray {
+            background-color: lightgray;
+        }
         th {
             background-color: #f0f0f0;
         }
@@ -50,8 +53,14 @@
     </style>
 </head>
 <body>
+    <div class="title1">彩票及购买日期</div>
+    <div class="table">
+        <table id="available-days">
+            <tr><th>彩票</th><th>周一</th><th>周二</th><th>周三</th><th>周四</th><th>周五</th><th>周六</th><th>周日</th></tr>
+        </table>
+    </div>
     <div class="title1">模拟选号奖励</div>
-    <div class="title">双色球（二、四、日）</div>
+    <div class="title">双色球</div>
     <div class="table">
         <table>
             <tr><th>奖级</th><th>奖励（有福运奖）</th><th>奖励（无福运奖）</th></tr>
@@ -64,7 +73,7 @@
             <tr><td>福运奖</td><td>8%</td><td>0%</td></tr>
         </table>
     </div>
-    <div class="title">超级大乐透（一、三、六）</div>
+    <div class="title">超级大乐透</div>
     <div class="table">
         <table>
             <tr><th>奖级</th><th>奖励</th></tr>
@@ -77,7 +86,7 @@
             <tr><td>七等奖</td><td>14%</td></tr>
         </table>
     </div>
-    <div class="title">快乐8（每天）</div>
+    <div class="title">快乐8</div>
     <div class="table">
         <table>
             <tr><th>选十</th><th>奖励</th></tr>
@@ -131,7 +140,7 @@
             <tr><td>选一中一</td><td>4%</td></tr>
         </table>
     </div>
-    <div class="title">3D（每天）</div>
+    <div class="title">福彩3D</div>
     <div class="table">
         <table>
             <tr><th>奖级</th><th>奖励</th></tr>
@@ -140,7 +149,7 @@
             <tr><td>中一位</td><td>3%</td></tr>
         </table>
     </div>
-    <div class="title">排列3（每天）</div>
+    <div class="title">排列3</div>
     <div class="table">
         <table>
             <tr><th>奖级</th><th>奖励</th></tr>
@@ -149,7 +158,7 @@
             <tr><td>中一位</td><td>3%</td></tr>
         </table>
     </div>
-    <div class="title">排列5（每天）</div>
+    <div class="title">排列5</div>
     <div class="table">
         <table>
             <tr><th>奖级</th><th>奖励</th></tr>
@@ -160,7 +169,7 @@
             <tr><td>前三中一</td><td>3%</td></tr>
         </table>
     </div>
-    <div class="title">七乐彩（一、三、五）</div>
+    <div class="title">七乐彩</div>
     <div class="table">
         <table>
             <tr><th>奖级</th><th>奖励</th></tr>
@@ -173,7 +182,7 @@
             <tr><td>七等奖</td><td>26%</td></tr>
         </table>
     </div>
-    <div class="title">7星彩（二、五、日）</div>
+    <div class="title">7星彩</div>
     <div class="table">
         <table>
             <tr><th>奖级</th><th>奖励</th></tr>
@@ -185,4 +194,31 @@
             <tr><td>六等奖</td><td>12%</td></tr>
         </table>
     </div>
+    <script>
+        const availableDays = {
+            "双色球": [false, true, false, true, false, false, true],
+            "超级大乐透": [true, false, true, false, false, true, false],
+            "快乐8": [true, true, true, true, true, true, true],
+            "福彩3D": [true, true, true, true, true, true, true],
+            "排列3": [true, true, true, true, true, true, true],
+            "排列5": [true, true, true, true, true, true, true],
+            "七乐彩": [true, false, true, false, true, false, false],
+            "7星彩": [false, true, false, false, true, false, true]
+        };
+        const table = document.getElementById("available-days");
+        for (const [lottery, days] of Object.entries(availableDays)) {
+            const row = document.createElement("tr");
+            const lotteryCell = document.createElement("td");
+            lotteryCell.textContent = lottery;
+            row.appendChild(lotteryCell);
+            for (const day of days) {
+                const cell = document.createElement("td");
+                if (day) {
+                    cell.classList.add("lightgray");
+                }
+                row.appendChild(cell);
+            }
+            table.appendChild(row);
+        }
+    </script>
 </html>
